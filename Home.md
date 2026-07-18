@@ -1,6 +1,5 @@
 ## English
 
-- [Home](Home-English)
 - [Installation](En-Installation)
 - [Usage](En-Usage)
 - [FAQ](En-FAQ)
