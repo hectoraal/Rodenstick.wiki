@@ -1,8 +1,3 @@
-﻿# Rodenstick Wiki
-
-This wiki is a read-only mirror of the `docs/` folder in the repository.
-Do not edit pages here; changes belong in the repository.
-
 ## English
 
 - [Home](Home-English)
@@ -11,9 +6,9 @@ Do not edit pages here; changes belong in the repository.
 - [FAQ](En-FAQ)
 - [Building](En-Building)
 
-## EspaÃ±ol
+## Español
 
 - [Inicio](Inicio-Espanol)
-- [InstalaciÃ³n](Es-Instalacion)
+- [Instalación](Es-Instalacion)
 - [Uso](Es-Uso)
 - [Preguntas frecuentes](Es-FAQ)
