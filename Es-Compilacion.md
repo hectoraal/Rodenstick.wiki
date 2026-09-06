@@ -78,7 +78,7 @@ doxygen Doxyfile
 ```
 
 El HTML queda en `docs/api/html`; abre `index.html` para leerlo. La copia
-publicada está en <https://hectoralvf.github.io/Rodenstick/api/>.
+publicada está en <https://hectoraal.github.io/Rodenstick/api/>.
 
 ### Sitio de documentación (MkDocs)
 
