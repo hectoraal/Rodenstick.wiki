@@ -1,4 +1,4 @@
-﻿**English**
+**English**
 
 - [Home](Home-English)
 - [Installation](En-Installation)
@@ -6,9 +6,10 @@
 - [FAQ](En-FAQ)
 - [Building](En-Building)
 
-**EspaÃ±ol**
+**Español**
 
 - [Inicio](Inicio-Espanol)
-- [InstalaciÃ³n](Es-Instalacion)
+- [Instalación](Es-Instalacion)
 - [Uso](Es-Uso)
 - [FAQ](Es-FAQ)
+- [Compilar](Es-Compilacion)

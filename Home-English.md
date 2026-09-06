@@ -1,4 +1,4 @@
-﻿# Rodenstick
+# Rodenstick
 
 Rodenstick is an accessibility tool for Windows that converts mouse input into
 a virtual Xbox 360 gamepad, so people with severely reduced mobility can play

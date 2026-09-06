@@ -1,4 +1,4 @@
-﻿# Rodenstick
+# Rodenstick
 
 Rodenstick es una herramienta de accesibilidad para Windows que convierte la
 entrada del ratón en un mando virtual de Xbox 360, para que personas con
@@ -24,6 +24,6 @@ botones del mando.
 - [Instalación](Es-Instalacion)
 - [Uso](Es-Uso)
 - [Preguntas frecuentes](Es-FAQ)
-- [Compilar desde el código fuente](En-Building) (en inglés)
+- [Compilar desde el código fuente](Es-Compilacion)
 
 Rodenstick es software libre bajo la [licencia GPL-3.0](https://www.gnu.org/licenses/gpl-3.0.html).

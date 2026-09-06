@@ -1,4 +1,4 @@
-﻿# Usage
+# Usage
 
 ## Starting and stopping
 

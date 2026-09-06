@@ -1,4 +1,4 @@
-﻿# Preguntas frecuentes
+# Preguntas frecuentes
 
 ## La barra de estado muestra "Controlador ViGEmBus no instalado"
 

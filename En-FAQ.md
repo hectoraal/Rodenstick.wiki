@@ -1,4 +1,4 @@
-﻿# FAQ
+# FAQ
 
 ## The status bar shows "ViGEmBus driver not installed"
 

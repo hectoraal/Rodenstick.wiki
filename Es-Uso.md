@@ -1,4 +1,4 @@
-﻿# Uso
+# Uso
 
 ## Iniciar y detener
 
